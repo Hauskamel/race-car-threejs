@@ -6,7 +6,7 @@
   /*
 		https://tailwindcss.com/docs/customizing-colors
 	*/
-  --primary: #262626; /* neutral-800 */
+  --primary: #b3b3b3; /* neutral-800 */
   --secondary: #171717; /* neutral-900 */
   --tertiary: #404040; /* neutral-700 */
   --color: #f3f3f3;
@@ -18,6 +18,16 @@ html,
 body {
   width: 100%;
   height: 100%;
+}
+
+#cameraPosition {
+  position: absolute;
+  color: white;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 5px;
+  border-radius: 3px;
+  pointer-events: none;
+  font-family: Arial, sans-serif;
 }
 
 .github-corner:hover .octo-arm {

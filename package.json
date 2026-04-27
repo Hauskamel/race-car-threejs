@@ -26,6 +26,8 @@
   },
   "dependencies": {
     "@vitejs/plugin-legacy": "^6.0.2",
+    "cannon-es": "^0.20.0",
+    "cannon-es-debugger": "^1.0.0",
     "three": "^0.174.0"
   },
   "devDependencies": {
